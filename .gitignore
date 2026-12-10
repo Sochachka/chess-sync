@@ -1,0 +1,7 @@
+*.exe
+*.obj
+*.pdb
+*.ilk
+.vs/
+chess_stats.txt
+monitor_results.csv
